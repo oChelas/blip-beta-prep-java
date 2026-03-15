@@ -16,7 +16,6 @@ A aplicação simula o *core* de um motor de apostas, permitindo a gestão de sa
 1. **Gestão de Utilizadores:** Criação de perfis com saldo inicial.
 2. **Validação de Transações:** O motor impede rigorosamente apostas de valor negativo ou apostas que excedam o saldo disponível na conta.
 3. **Cálculo de *Odds* Dinâmicas:** Um algoritmo ajusta a *odd* oferecida com base num *streak* de vitórias recentes da equipa, protegendo o limite mínimo de mercado (1.01).
-4. **Interface Interativa:** Menu em ciclo contínuo para realizar múltiplas operações de teste sem reiniciar o sistema.
 
 ## Qualidade e Testes (JUnit 5)
 O rigor técnico foi assegurado através de testes unitários que garantem a fiabilidade das regras de negócio. O projeto inclui cobertura para:
