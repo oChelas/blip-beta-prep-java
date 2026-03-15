@@ -39,7 +39,7 @@ mvn clean install
 
 3. Executa a classe `Main.java` através do teu IDE para iniciares a simulação na consola.
 
-4. Para correr a bateria de testes:
+4. Para dar run:
 ```bash
 mvn test
 ```
