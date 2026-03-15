@@ -1,6 +1,6 @@
 # 🎲 Blip Bet Engine
 
-Este projeto é um simulador de apostas (Betting Engine) desenvolvido em Java. O objetivo principal é demonstrar a aplicação de boas práticas de engenharia de software, lógica de domínio robusta e testes unitários rigorosos. Tudo desenvolvido de acordo com os requisitos do relatório final.
+Este projeto é um simulador de apostas (Betting Engine) desenvolvido em Java. O objetivo principal é demonstrar a aplicação de boas práticas de engenharia de software, lógica de domínio robusta e testes unitários rigorosos. 
 
 ## O Projeto
 
